@@ -42,9 +42,10 @@
 ### Certifications:
 * [Google Cloud Professional Certificates](https://www.credly.com/users/a.mahdy/):
 
-[<img src="https://images.credly.com/size/340x340/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" alt="PCD - Professional Cloud Developer" width="120">](https://www.credly.com/badges/d7a06297-63e7-43c5-9133-e8182bf7e8e9)
-[<img src="https://images.credly.com/size/340x340/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" alt="PCA - Professional Cloud Architect" width="120">](https://www.credly.com/badges/da8175f3-8fdc-47a7-9c6e-9bdcc5562b9b)
-[<img src="https://images.credly.com/size/340x340/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" alt="ACE - Associate Cloud Engineer" width="120">](https://www.credly.com/badges/9dd9dd38-368f-481e-856f-9565c99d0113)
+[<img src="https://images.credly.com/size/340x340/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" alt="PCD - Professional Cloud Developer" width="120">](https://www.credly.com/badges/34be90db-7c34-47d0-a58c-8dc7152f3c05)
+[<img src="https://images.credly.com/size/340x340/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" alt="PCA - Professional Cloud Architect" width="120">](https://www.credly.com/badges/deb93b95-cc90-4026-9b25-c48324dc286c)
+[<img src="https://images.credly.com/size/680x680/images/4ea0ec5c-6258-4c26-9282-6ed233c0c7ac/image.png" alt="PCSE - Professional Security Engineer" width="120">](https://www.credly.com/badges/b6da749e-350c-4d7d-841f-5b68fcf9547a)
+[<img src="https://images.credly.com/size/340x340/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png" alt="ACE - Associate Cloud Engineer" width="120">](https://www.credly.com/badges/f33ff97e-7ddb-4b7d-9b90-439cc5456868)
 [<img src="https://images.credly.com/size/340x340/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" alt="GAIL - Generative AI Leader" width="120">](https://www.credly.com/badges/749d0035-82e8-4470-b0c4-af2e76049571)
 [<img src="https://images.credly.com/size/340x340/images/44994cda-b5b0-44cb-9a6d-d29b57163073/image.png" alt="CDL - Cloud Digital Leader" width="120">](https://www.credly.com/badges/fbaeb1f1-a43f-4dea-85f5-aa3ffcfa31d0)
 [<img src="https://images.credly.com/size/340x340/images/16d3e89c-4af5-47d8-a502-2a93b02c26d4/image.png" alt="PGWA - Professional Google Workspace Administrator" width="120">](https://www.credly.com/badges/ac69cea5-aa05-4878-9578-e4279f0b44f8)

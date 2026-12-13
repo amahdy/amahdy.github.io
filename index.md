@@ -42,6 +42,8 @@
 ### Certifications:
 * [Google Cloud Professional Certificates](https://www.credly.com/users/a.mahdy/):
 
+[<img src="https://images.credly.com/size/340x340/images/aa463b72-a112-4858-8677-7cae3e00ec2e/blob" alt="PAA - 
+Professional Agentic Architect" width="120">](https://www.credly.com/badges/cdef9f46-973f-4da0-a1ca-19028323c074)
 [<img src="https://images.credly.com/size/340x340/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" alt="PMLE - 
 Professional Machine Learning Engineer" width="120">](https://www.credly.com/badges/681f2dfe-9252-4fbd-982b-9f268b923b1e)
 [<img src="https://images.credly.com/size/340x340/images/614465c6-1d80-4ae6-a323-753de224422a/image.png" alt="PCD - Professional Cloud Developer" width="120">](https://www.credly.com/badges/34be90db-7c34-47d0-a58c-8dc7152f3c05)
